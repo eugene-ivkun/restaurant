@@ -1,0 +1,589 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"/>
+    <link rel="stylesheet" href="libs/star rating/star-rating-svg.css">
+    <link rel="stylesheet" href="css/style.min.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <div class="header__inner">
+                <a href="index.html" class="logo header__logo">
+                    <img src="img/logo.svg" alt="Логотип" class="logo__img">
+                </a>
+                <div class="header__menu-wrap">
+                    <nav class="header__menu">
+                        <ul class="header__menu-list">
+                            <li class="header__menu-item">
+                                <a href="#" class="header__menu-link">Home</a>
+                            </li>
+                            <li class="header__menu-item">
+                                <a href="#" class="header__menu-link">Manu</a>
+                            </li>
+                            <li class="header__menu-item">
+                                <a href="#" class="header__menu-link">Services</a>
+                            </li>
+                            <li class="header__menu-item">
+                                <a href="#" class="header__menu-link">Food Carts</a>
+                            </li>
+                        </ul>
+                    </nav>
+                </div>
+                <div class="header__control">
+                    <button class="header-btn header__control-btn">
+                        <svg class="header-btn__icon" width="18px" height="18px">
+                            <use href="img/sprite.svg#find"></use>
+                        </svg>
+                    </button>
+                    <button class="header-btn header__control-btn">
+                        <svg class="header-btn__icon" width="17.75px" height="19.5px">
+                            <use href="img/sprite.svg#cart"></use>
+                        </svg>
+                        <span class="header-btn__number">2</span>
+                    </button>
+                    <button class="menu-btn header-btn header-btn--mb-menu header__control-btn">
+                        <svg class="header-btn__icon header-btn__icon--menu-open" width="18px" height="18px">
+                            <use href="img/sprite.svg#burger"></use>
+                        </svg>
+                        <svg class="header-btn__icon header-btn__icon--menu-close" width="18px" height="18px">
+                            <use href="img/sprite.svg#close"></use>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </header>
+    <main>
+    <section class="banner">
+        <div class="container">
+            <div class="banner__inner">
+                <div class="banner__main">
+                    <div class="banner__text">
+                        <div class="banner__slogan">
+                            <div class="banner__slogan-text">Eat healthy, Stay Healthy</div>
+                        </div>
+                        <h1 class="banner__title">Be the <span>first</span> delivery & Easy pick up</h1>
+                        <p class="banner__descr">We will deliver your food within 30 minutes in your town,If we would fail,we will give the food free.</p>
+                        <div class="banner__btn-wrap">
+                            <a href="#" class="banner__btn btn btn--brand-color btn--lg btn--arrow-anim btn--arrow-anim btn--mobile-wide">
+                                <span>Order Now</span>
+                                <svg class="btn__arrow">
+                                    <use href="img/sprite.svg#arrow"></use>
+                                </svg>
+                            </a>
+                            <a href="#" class="banner__btn btn btn--empty btn--lg btn--mobile-wide">Book a Table</a>
+                        </div>
+                    </div>
+                    <div class="banner__types">
+                        <div class="banner__types-block types-block">
+                            <div class="types-block-inner">
+                                <img src="img/hero/types-1.png" alt="Еда" class="types-block__img">
+                                <h2 class="types-block__name">Chicken biryani</h2>
+                            </div>
+                            <div class="types-block__shape">
+                                <div class="types-block__shape-inner"></div>
+                            </div>
+                        </div>
+                        <div class="banner__types-block types-block">
+                            <div class="types-block-inner">
+                                <img src="img/hero/types-2.png" alt="Еда" class="types-block__img">
+                                <h2 class="types-block__name">Hundi mutton</h2>
+                            </div>
+                            <div class="types-block__shape types-block__shape--color">
+                                <div class="types-block__shape-inner"></div>
+                            </div>
+                        </div>
+                        <div class="banner__types-block types-block">
+                            <div class="types-block-inner">
+                                <img src="img/hero/types-3.png" alt="Еда" class="types-block__img">
+                                <h2 class="types-block__name">kala bhuna</h2>
+                            </div>
+                            <div class="types-block__shape">
+                                <div class="types-block__shape-inner"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="banner__slider-wrap">
+                    <div class="banner__burger-wrap">
+                        <div class="banner__tooltip">
+                            <div class="banner__tooltip-num">10%</div>
+                            <p class="banner__tooltip-text">Discount for 2 orders</p>
+                            <div class="banner__tooltip-discount">
+                                <svg class="banner__tooltip-discount-icon">
+                                    <use href="img/sprite.svg#discount-bg"></use>
+                                </svg>
+                            </div>
+                        </div>
+                        <div class="banner__burger">
+                            <img src="img/hero/burder-lg-img.png" alt="Бургер" class="banner__burger-img">
+                            <div class="banner__burger-bg">
+                                <div class="banner__burger-bg-inner"></div>
+                            </div>
+                            <div class="banner__arrow-img-wrap">
+                                <svg class="banner__arrow-img">
+                                    <use href="img/sprite.svg#long-arrow"></use>
+                                </svg>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="banner__slider swiper">
+                        <div class="banner__slider-control">
+                            <button id="banner-slider-btn-prev" class="banner__slider-btn btn btn--sm btn--brand-color">
+                                <svg class="btn__arrow btn__arrow--prev">
+                                    <use href="img/sprite.svg#arrow"></use>
+                                </svg>
+                            </button>
+                            <button id="banner-slider-btn-next" class="banner__slider-btn btn btn--brand-color btn--sm">
+                                <svg class="btn__arrow">
+                                    <use href="img/sprite.svg#arrow"></use>
+                                </svg>
+                            </button>
+                        </div>
+                        <div class="swiper-wrapper">
+                            <div class="swiper-slide persone-item persone-item--banner">
+                                <div class="persone-item__photo-wrap">
+                                    <img src="img/hero/portret-1.jpg" alt="Портрет" class="persone-item__photo">
+                                </div>
+                                <div class="persone-item__info">
+                                    We will deliver your food within 30 minutes in your town.
+                                </div>
+                            </div>
+                            <div class="swiper-slide persone-item persone-item--banner">
+                                <div class="persone-item__photo-wrap">
+                                    <img src="img/hero/portret-1.jpg" alt="Портрет" class="persone-item__photo">
+                                </div>
+                                <div class="persone-item__info">
+                                    We will deliver your food within 30 minutes in your town.
+                                </div>
+                                <!-- <blockquote class="banner__slider-text">We will deliver your food within 30 minutes in your town.</blockquote> -->
+                            </div>
+                            <div class="swiper-slide persone-item persone-item--banner">
+                                <div class="persone-item__photo-wrap">
+                                    <img src="img/hero/portret-1.jpg" alt="Портрет" class="persone-item__photo">
+                                </div>
+                                <div class="persone-item__info">
+                                    We will deliver your food within 30 minutes in your town.
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="popular-dishes block-section section-padding">
+        <div class="container">
+            <h2 class="block-section__title content-title content-title--decor-line">
+                Our Popular <span>Dishes</span>
+            </h2>
+            <div class="block-section__row">
+                <div class="block-section-item block-section-item--popular-dishes">
+                    <a href="#" class="block-section-item__photo-wrap">
+                        <img src="img/dishes/img-1.png" alt="Kala Bhuna" class="block-section-item__photo">
+                    </a>
+                    <div class="block-section-item__inner">
+                        <div class="block-section-item__rating">
+                            <div class="block-section-item__rating-elem rating-elem">
+                                <svg class="rating-elem__icon rating-elem__icon--star">
+                                    <use href="img/sprite.svg#star"></use>
+                                </svg>
+                                <span class="rating-elem__num">4.5</span>
+                            </div>
+                            <div class="block-section-item__rating-elem rating-elem rating-elem--flex-end">
+                                <svg class="rating-elem__icon rating-elem__icon--love">
+                                    <use href="img/sprite.svg#love"></use>
+                                </svg>
+                                <span class="rating-elem__num">1.5k</span>
+                            </div>
+                        </div>
+                        <a href="#" class="block-section-item__text">
+                            <h3 class="block-section-item__title">Kala Bhuna</h3>
+                            <p class="block-section-item__descr">We will deliver your food within 30 minutes in your town, If we would.</p>
+                        </a>
+                        <div class="block-section-item__info">
+                            <div class="block-section-item__price">$<span>50.99</span></div>
+                            <button class="block-section-item__btn-add btn btn--lg">Add to Cart</button>
+                        </div>
+                    </div>
+                    <div class="block-section-item__shape"></div>
+                </div>
+                <div class="block-section-item block-section-item--popular-dishes">
+                    <a href="#" class="block-section-item__photo-wrap">
+                        <img src="img/dishes/img-2.png" alt="Meat Cu" class="block-section-item__photo">
+                    </a>
+                    <div class="block-section-item__inner">
+                        <div class="block-section-item__rating">
+                            <div class="block-section-item__rating-elem rating-elem">
+                                <svg class="rating-elem__icon rating-elem__icon--star">
+                                    <use href="img/sprite.svg#star"></use>
+                                </svg>
+                                <span class="rating-elem__num">4.5</span>
+                            </div>
+                            <div class="block-section-item__rating-elem rating-elem rating-elem--flex-end">
+                                <svg class="rating-elem__icon rating-elem__icon--love">
+                                    <use href="img/sprite.svg#love"></use>
+                                </svg>
+                                <span class="rating-elem__num">1.5k</span>
+                            </div>
+                        </div>
+                        <a href="#" class="block-section-item__text">
+                            <h3 class="block-section-item__title">Meat Cu</h3>
+                            <p class="block-section-item__descr">We will deliver your food within 30 minutes in your town, If we would.</p>
+                        </a>
+                        <div class="block-section-item__info">
+                            <div class="block-section-item__price">$<span>101.99</span></div>
+                            <button class="block-section-item__btn-add btn btn--lg">Add to Cart</button>
+                        </div>
+                    </div>
+                    <div class="block-section-item__shape"></div>
+                </div>
+
+                <div class="block-section-item block-section-item--popular-dishes">
+                    <a href="#" class="block-section-item__photo-wrap">
+                        <img src="img/dishes/img-3.png" alt="Chose your Meals" class="block-section-item__photo">
+                    </a>
+                    <div class="block-section-item__inner">
+                        <div class="block-section-item__rating">
+                            <div class="block-section-item__rating-elem rating-elem">
+                                <svg class="rating-elem__icon rating-elem__icon--star">
+                                    <use href="img/sprite.svg#star"></use>
+                                </svg>
+                                <span class="rating-elem__num">4.5</span>
+                            </div>
+                            <div class="block-section-item__rating-elem rating-elem rating-elem--flex-end">
+                                <svg class="rating-elem__icon rating-elem__icon--love">
+                                    <use href="img/sprite.svg#love"></use>
+                                </svg>
+                                <span class="rating-elem__num">1.5k</span>
+                            </div>
+                        </div>
+                        <a href="#" class="block-section-item__text">
+                            <h3 class="block-section-item__title">Chose your Meals</h3>
+                            <p class="block-section-item__descr">We will deliver your food within 30 minutes in your town, If we would.</p>
+                        </a>
+                        <div class="block-section-item__info">
+                            <div class="block-section-item__price">$<span>300.99</span></div>
+                            <button class="block-section-item__btn-add btn btn--lg">Add to Cart</button>
+                        </div>
+                    </div>
+                    <div class="block-section-item__shape"></div>
+                </div>
+
+            </div>
+        </div>
+        <svg class="popular-dishes__bg-clip" preserveAspectRatio="none" viewBox="0 0 1458 96" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M720.5 95.5C952.484 98.208 1249.83 45 1458 7.5V0H0V2.5C187 37 467.5 92.5467 720.5 95.5Z" fill="white"/>
+        </svg>  
+    </section>
+    <section class="about-work block-section section-padding">
+        <div class="container">
+            <h2 class="block-section__title content-title content-title--decor-line">
+                How dose it <span>Works</span>
+            </h2>
+            <div class="block-section__row">
+
+                <a href="#" class="block-section-item block-section-item--about-work">
+                    <div class="block-section-item__photo-wrap">
+                        <img src="img/about-work/img-1.png" alt="Chose your Meals" class="block-section-item__photo">
+                    </div>
+                    <div class="block-section-item__inner">
+                        <div href="#" class="block-section-item__text">
+                            <h3 class="block-section-item__title">Chose your Meals</h3>
+                            <p class="block-section-item__descr">We will deliver your food within 30 minutes in your town, If we would.</p>
+                        </div>
+                        <div class="block-section-item__btn-more btn">
+                            <span>Reed More</span>
+                            <svg class="btn__arrow">
+                                <use href="img/sprite.svg#arrow"></use>
+                            </svg>
+                        </div>
+                    </div>
+                    <div class="block-section-item__shape"></div>
+                </a>
+
+                <a href="#" class="block-section-item block-section-item--about-work">
+                    <div class="block-section-item__photo-wrap">
+                        <img src="img/about-work/img-2.png" alt="Chose your Meals" class="block-section-item__photo">
+                    </div>
+                    <div class="block-section-item__inner">
+                        <div href="#" class="block-section-item__text">
+                            <h3 class="block-section-item__title">Chose your Meals</h3>
+                            <p class="block-section-item__descr">We will deliver your food within 30 minutes in your town, If we would.</p>
+                        </div>
+                        <div class="block-section-item__btn-more btn">
+                            <span>Reed More</span>
+                            <svg class="btn__arrow">
+                                <use href="img/sprite.svg#arrow"></use>
+                            </svg>
+                        </div>
+                    </div>
+                    <div class="block-section-item__shape"></div>
+                </a>
+
+                <a href="#" class="block-section-item block-section-item--about-work">
+                    <div class="block-section-item__photo-wrap">
+                        <img src="img/about-work/img-3.png" alt="Chose your Meals" class="block-section-item__photo">
+                    </div>
+                    <div class="block-section-item__inner">
+                        <div href="#" class="block-section-item__text">
+                            <h3 class="block-section-item__title">Chose your Meals</h3>
+                            <p class="block-section-item__descr">We will deliver your food within 30 minutes in your town, If we would.</p>
+                        </div>
+                        <div class="block-section-item__btn-more btn">
+                            <span>Reed More</span>
+                            <svg class="btn__arrow">
+                                <use href="img/sprite.svg#arrow"></use>
+                            </svg>
+                        </div>
+                    </div>
+                    <div class="block-section-item__shape"></div>
+                </a>
+
+
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="healthy section-padding">
+        <div class="container">
+            <div class="healthy__inner">
+                <div class="healthy__main">
+                    <div class="healthy__main-inner">
+                        <h2 class="healthy__title">Eat Healthy, Stay Healthy</h2>
+                        <div class="healthy__types-block types-block types-block--healthy">
+                            <div class="types-block-inner">
+                                <img src="img/hero/types-1.png" alt="Еда" class="types-block__img">
+                                <h2 class="types-block__name">Chicken biryani</h2>
+                            </div>
+                            <div class="types-block__shape">
+                                <div class="types-block__shape-inner"></div>
+                            </div>
+                        </div>
+                        <div class="healthy__text">
+                            <p class="healthy__descr">The standard chunk of Lorem Ipsum used since the 1500s is reproduced below for those interested. Sections 1.10.32.</p>
+                            <a href="#" class="healthy__btn-more btn btn--brand-color btn--lg btn--arrow-anim btn--arrow-anim">
+                                <span>Reed More</span>
+                                <svg class="btn__arrow">
+                                    <use href="img/sprite.svg#arrow"></use>
+                                </svg>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="healthy__img-wrap">
+                        <img src="img/healthy/img-1.png" alt="healthy" class="healthy__img">
+                        <div class="healthy__arrow-wrap">
+                            <svg class="healthy__arrow">
+                                <use href="img/sprite.svg#long-arrow"></use>
+                            </svg>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="healthy__articles">
+                    <article class="healthy__articles-card">
+                        <div class="healthy__articles-card-date">2 days ago</div>
+                        <h3 class="healthy__articles-card-title">Meet Deanna Cook, a Kids Cookbook Author</h3>
+                        <div class="healthy__persone-item persone-item">
+                            <div class="persone-item__photo-wrap">
+                                <img src="img/hero/portret-1.jpg" alt="Портрет" class="persone-item__photo">
+                            </div>
+                            <div class="persone-item__info">
+                                <div class="persone-item__info-name">Md. Athik Foisal</div>
+                                <div class="persone-item__info-about">UI/UX Designer</div>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="healthy__articles-card">
+                        <div class="healthy__articles-card-date">2 days ago</div>
+                        <h3 class="healthy__articles-card-title">Meet Deanna Cook, a Kids Cookbook Author</h3>
+                        <div class="healthy__persone-item persone-item">
+                            <div class="persone-item__photo-wrap">
+                                <img src="img/hero/portret-1.jpg" alt="Портрет" class="persone-item__photo">
+                            </div>
+                            <div class="persone-item__info">
+                                <div class="persone-item__info-name">Md. Athik Foisal</div>
+                                <div class="persone-item__info-about">UI/UX Designer</div>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="customers-reaction section-padding">
+        <div class="customers-reaction__container container">
+            <h2 class="customers-reaction__title content-title content-title--decor-line content-title--right">
+                Customers <span>Reaction</span>
+            </h2>
+            <div class="customers-reaction__inner">
+                <div class="customers-reaction__img-wrap">
+                    <img src="img/customers-reaction/img.png" alt="reaction" class="customers-reaction__img">
+                </div>
+                <div class="reaction-slider swiper">
+                    <div class="reaction-slider__wrapper swiper-wrapper">
+                        <div class="reaction-slider__slide swiper-slide">
+                            <div class="reaction-slider__slide-top">
+                                <span class="verif-status">
+                                    <svg class="verif-status__icon" width="12px" height="9px">
+                                        <use href="img/sprite.svg#done-icon"></use>
+                                    </svg>
+                                    <span class="verif-status__text">Verified Purchase</span>
+                                </span>
+                                <span class="reaction-date">23 Nov 2021</span>
+                            </div>
+                            <blockquote class="reaction-slider__blockquote">Lorem ipsum dolor sit amet, consectetur adipiscing elit ut aliquam, purus sit amet luctus venenatis, lectus magna fringilla urna, porttitor </blockquote>
+
+                            <div class="persone-item persone-item--reaction">
+                                <div class="persone-item__photo-wrap">
+                                    <img src="img/hero/portret-1.jpg" alt="Портрет" class="persone-item__photo">
+                                </div>
+                                <div class="persone-item__info">
+                                    <div class="persone-item__info-name">Md. Athik Foisal</div>
+                                    <div class="persone-item__info-about">UI/UX Designer</div>
+                                    <div class="persone-item__info-rating" data-rating="2.5"></div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="reaction-slider__slide swiper-slide">
+                            <div class="reaction-slider__slide-top">
+                                <span class="verif-status">
+                                    <svg class="verif-status__icon" width="12px" height="9px">
+                                        <use href="img/sprite.svg#done-icon"></use>
+                                    </svg>
+                                    <span class="verif-status__text">Verified Purchase</span>
+                                </span>
+                                <span class="reaction-date">23 Nov 2021</span>
+                            </div>
+                            <blockquote class="reaction-slider__blockquote">Lorem ipsum dolor sit amet, consectetur adipiscing elit ut aliquam, purus sit amet luctus venenatis, lectus magna fringilla urna, porttitor </blockquote>
+                            <div class="persone-item persone-item--reaction">
+                                <div class="persone-item__photo-wrap">
+                                    <img src="img/hero/portret-1.jpg" alt="Портрет" class="persone-item__photo">
+                                </div>
+                                <div class="persone-item__info">
+                                    <div class="persone-item__info-name">Md. Athik Foisal</div>
+                                    <div class="persone-item__info-about">UI/UX Designer</div>
+                                    <div class="persone-item__info-rating" data-rating="2.5"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="reaction-slider__control">
+                        <button id="reaction-slider-btn-prev" class="reaction-slider__btn btn btn--sm btn--brand-color">
+                            <svg class="btn__arrow btn__arrow--prev">
+                                <use href="img/sprite.svg#arrow"></use>
+                            </svg>
+                        </button>
+                        <button id="reaction-slider-btn-next" class="reaction-slider__btn btn btn--brand-color btn--sm">
+                            <svg class="btn__arrow">
+                                <use href="img/sprite.svg#arrow"></use>
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="footer__main">
+            <div class="container">
+                <div class="footer__main-row">
+                    <div class="footer__brand">
+                        <img class="logo footer__brand-logo" src="img/logo.svg" alt="Логотип">
+                        <div class="footer__brand-text">Design amazing digital experiences that create more happy in the world.</div>
+                    </div>
+                    <div class="footer__menu">
+                        <h2 class="footer__menu-title">Product</h2>
+                        <ul class="footer__menu-list">
+                            <li class="footer__menu-item">
+                                <a href="#" class="footer__menu-link">Home</a>
+                                <a href="#" class="footer__menu-link">Products</a>
+                                <a href="#" class="footer__menu-link">About</a>
+                                <a href="#" class="footer__menu-link">Contact</a>
+                                <a href="#" class="footer__menu-link">FAQ</a>
+                                <a href="#" class="footer__menu-link">Releases</a>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="footer__menu">
+                        <h2 class="footer__menu-title">Social</h2>
+                        <ul class="footer__menu-list">
+                            <li class="footer__menu-item">
+                                <a href="#" class="footer__menu-link">Twitter</a>
+                                <a href="#" class="footer__menu-link">LinkedIn</a>
+                                <a href="#" class="footer__menu-link">Facebook</a>
+                                <a href="#" class="footer__menu-link">GitHub</a>
+                                <a href="#" class="footer__menu-link">AngelList</a>
+                                <a href="#" class="footer__menu-link">Dribbble</a>
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="footer__menu">
+                        <h2 class="footer__menu-title">Legal</h2>
+                        <ul class="footer__menu-list">
+                            <li class="footer__menu-item">
+                                <a href="#" class="footer__menu-link">Terms</a>
+                                <a href="#" class="footer__menu-link">Privacy</a>
+                                <a href="#" class="footer__menu-link">Cookies</a>
+                                <a href="#" class="footer__menu-link">Licenses</a>
+                                <a href="#" class="footer__menu-link">Settings</a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="footer__end">
+            <div class="container">
+                <div class="footer__end-inner">
+                    <div class="footer__end-text"><span>©</span> 2022 Falcon Thought. All rights reserved.</div>
+                    <ul class="footer__end-social">
+                        <li class="footer__end-social-item">
+                            <a href="#" class="footer__end-social-link">
+                                <svg class="footer__end-social-icon">
+                                    <use href="img/sprite.svg#twitter"></use>
+                                </svg>
+                            </a>
+                        </li>
+                        <li class="footer__end-social-item">
+                            <a href="#" class="footer__end-social-link">
+                                <svg class="footer__end-social-icon">
+                                    <use href="img/sprite.svg#linkedin"></use>
+                                </svg>
+                            </a>
+                        </li>
+                        <li class="footer__end-social-item">
+                            <a href="#" class="footer__end-social-link">
+                                <svg class="footer__end-social-icon">
+                                    <use href="img/sprite.svg#facebook"></use>
+                                </svg>
+                            </a>
+                        </li>
+                        <li class="footer__end-social-item">
+                            <a href="#" class="footer__end-social-link">
+                                <svg class="footer__end-social-icon">
+                                    <use href="img/sprite.svg#github"></use>
+                                </svg>
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    </main>
+    <script src="libs/jquery.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script src="libs/star rating/jquery.star-rating-svg.min.js"></script>
+    <script src="js/script.min.js"></script>
+</body>
+</html>
